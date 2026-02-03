@@ -3,11 +3,11 @@ import { View, Text, Button } from "react-native";
 import { socket } from "../services/socket";
 
 export default function IncomingCall({ route, navigation }: any) {
-  const { roomId } = route.params || {};
+  const { roomId } = route.params;
 
   return (
-    <View>
-      <Text>📞 Incoming Call</Text>
+    <View style={{ padding: 20 }}>
+      <Text style={{ fontSize: 20 }}>📞 Incoming Call</Text>
 
       <Button
         title="Accept"
