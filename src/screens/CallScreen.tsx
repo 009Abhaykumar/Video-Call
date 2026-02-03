@@ -64,15 +64,15 @@ export default function CallScreen({ route }: any) {
 
   return (
     <View style={styles.container}>
-      <RtcSurfaceView
+      {/* <RtcSurfaceView
   canvas={{
     uid: 0,
     renderMode: RenderModeType.RenderModeFit,
   }}
   style={{ flex: 1 }}
-/>
+/> */}
 
-      {/* <RtcSurfaceView style={styles.video} canvas={{ uid: 0 }} /> */}
+      <RtcSurfaceView style={styles.video} canvas={{ uid: 0 }} />
     </View>
   );
 }
